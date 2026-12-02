@@ -1,0 +1,10 @@
+# synthetic lab results: patient_id,test,value,unit
+P001,glucose,95,mg/dL
+P002,glucose,110.5,mg/dL
+P003,hemoglobin,13.2,g/dL
+P004,glucose,abc,mg/dL
+P005,hemoglobin,-4,g/dL
+P006,glucose
+
+P007,hemoglobin,14.1,g/dL
+P008,glucose,102,mg/dL
