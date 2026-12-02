@@ -1,0 +1,15 @@
+# Python auto-generated
+__pycache__/
+*.pyc
+
+# Tool caches
+.mypy_cache/
+.ruff_cache/
+.pytest_cache/
+
+# Virtual envs
+.venv/
+venv/
+
+# Secrets
+.env
